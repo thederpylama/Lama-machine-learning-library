@@ -1,6 +1,6 @@
-# Lama-machine-learning-api
-A TensoreFlow-Keras like machine learning API that uses Numpy for matrix math.
-This is a Python machine learning API that is designed to have similar syntax to TensorFlow-Keras.
+# Lama-machine-learning-library
+A TensoreFlow-Keras like machine learning library that uses Numpy for matrix math.
+This is a Python machine learning library that is designed to have similar syntax to TensorFlow-Keras.
 It is written in bare Python, except for the matrix math that is done using Numpy.
 
 Layers Types:
